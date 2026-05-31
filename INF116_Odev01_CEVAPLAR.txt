@@ -1,0 +1,8 @@
+1.a)../../Documents/testing.py
+1.b)/home/Documents/testing.py
+2.)lshw -C memory | grep "description:"
+3.)15 18 1,15 */2 *
+4.)cp ~/Documents/PythonProjects/*.py /media/backup
+6.)Komut: alias ll='ls -la'
+Kalıcılık için düzenlenmesi gereken dosya: ~/.bashrc ( Zsh kullanılıyorsa ~/.zshrc)
+7.)Hataları ekranda görmemek için /dev/null konumuna yönlendirilmeli (komutun sonuna 2> /dev/null eklenmeli).
